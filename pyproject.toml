@@ -1,0 +1,22 @@
+[project]
+name = "axlevy-adp-3d"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "biopython==1.83",
+    "generate-chroma==1.0.0",
+    "hydra-orm>=0.1.0",
+    "matplotlib>=3.10.8",
+    "mrcfile==1.5.0",
+    "numpy<2",
+    "plotly==5.18.0",
+    "scipy==1.14.1",
+    "torch==2.1.2",
+]
+
+[tool.uv.sources]
+hydra-orm = [
+    { git = "https://github.com/reepoi/hydra-orm", tag = "v0.1.4" },
+]

@@ -1,0 +1,21 @@
+[2026-02-02 18:50:16,959][distances_to_structure.py][INFO] - Command: python distances_to_structure.py rng_seed=230 cif=7r5b
+[2026-02-02 18:50:16,965][distances_to_structure.py][INFO] - Conf(root_dir='/home/ttransue/GitHub/axlevy-adp-3d',
+     out_dir='/home/ttransue/GitHub/axlevy-adp-3d/outputs',
+     run_subdir='runs',
+     prediction_filename='output',
+     device='cuda',
+     alt_id='98opc9c6',
+     rng_seed=230,
+     cif='7r5b',
+     n_distances=-1,
+     epochs=1000,
+     population_size=8,
+     lr_distance=0.01,
+     rho_distance=0.99,
+     temporal_schedule='sqrt',
+     t=1.0,
+     use_diffusion=1,
+     init_gt=0,
+     log_every=10,
+     id=21)
+[2026-02-02 18:50:16,965][distances_to_structure.py][INFO] - Output directory: /home/ttransue/GitHub/axlevy-adp-3d/outputs/runs/98opc9c6

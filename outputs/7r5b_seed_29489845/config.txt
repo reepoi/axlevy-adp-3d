@@ -1,0 +1,15 @@
+cif: data/cifs/7r5b.cif
+epochs: 1000
+init_gt: 0
+log_every: 10
+lr_distance: 0.01
+n_distances: -1
+outdir: outputs/7r5b_seed_29489845
+population_size: 8
+rho_distance: 0.99
+seed: 29489845
+t: 1.0
+temporal_schedule: sqrt
+use_diffusion: 1
+weights_backbone: None
+weights_design: None
